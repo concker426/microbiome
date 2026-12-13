@@ -1,4 +1,4 @@
-# Monitor Report — 2026-12-13 11:30:01
+# Monitor Report — 2026-12-13 11:40:01
 
 ## Processes
 - **A (merged_all)**: **NOT RUNNING** :red_circle:
@@ -6,8 +6,8 @@
 
 ## GPU
 ```
-0, NVIDIA L40, 19345 MiB, 46068 MiB, 93 %
-1, NVIDIA L40, 40588 MiB, 46068 MiB, 72 %
+0, NVIDIA L40, 19345 MiB, 46068 MiB, 6 %
+1, NVIDIA L40, 40588 MiB, 46068 MiB, 74 %
 2, NVIDIA L40, 34100 MiB, 46068 MiB, 100 %
 ```
 
@@ -21,4 +21,4 @@
 ```
 ```
 
-*Auto: 11:30:01*
+*Auto: 11:40:01*
